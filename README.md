@@ -197,19 +197,6 @@ Dzhumashev, R. and A. Tursunalieva (2027). A test for instrumental variable
 validity using a partially identified correlation restriction. *Econometric
 Reviews* 46(1), 112–137. https://doi.org/10.1080/07474938.2026.2741548
 
-```bibtex
-@article{dzhumashev2026cr,
-  author  = {Dzhumashev, Ratbek and Tursunalieva, Ainura},
-  title   = {A test for instrumental variable validity using a partially identified correlation restriction},
-  journal = {Econometric Reviews},
-  volume  = {46},
-  number  = {1},
-  pages   = {112--137},
-  year    = {2027},
-  doi     = {10.1080/07474938.2026.2741548}
-}
-```
-
 In R, `citation("ivcrtest")` returns this reference.
 
 ## License
