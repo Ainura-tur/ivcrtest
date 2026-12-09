@@ -15,7 +15,7 @@ Description: Tests whether the orthogonality restriction on an instrument remain
     Bei (2024) <doi:10.2139/ssrn.5023605>, computed through the exact
     two-dimensional linear reparameterisation of the finite-grid map, with
     Imbens-Manski/Stoye and naive selected-endpoint intervals reported as
-    diagnostics. The test is described in Dzhumashev and Tursunalieva (2026)
+    diagnostics. The test is described in Dzhumashev and Tursunalieva (2027)
     <doi:10.1080/07474938.2026.2741548>.
 URL: https://github.com/Ainura-tur/ivcrtest
 BugReports: https://github.com/Ainura-tur/ivcrtest/issues

@@ -11,6 +11,9 @@
   projection interval, and with it the MCUB interval, can move slightly. The
   conditional interval does not use `c_bd` and is unchanged. In the paper's
   applications, no test decision changes.
+* `citation("ivcrtest")`, the README and the help pages now give the
+  article's volume, issue and pages: Dzhumashev and Tursunalieva (2027),
+  *Econometric Reviews* 46(1), 112–137.
 
 # ivcrtest 0.2.2
 
