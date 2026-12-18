@@ -11,15 +11,19 @@ article's volume, issue and pages to the citation, and a logo to the README.
 
 0 errors | 0 warnings | 1 note
 
-* Possibly misspelled words in DESCRIPTION: Bei, Dzhumashev, Imbens,
-  Manski, Stoye and Tursunalieva are surnames; endogeneity and
-  reparameterisation are technical terms.
+* Days since last update: 6, in our checks on 18 December. This update
+  fixes the c_bd error described above.
+
+* The local check reported the ORCID URLs
+  https://orcid.org/0000-0003-2428-2762 and
+  https://orcid.org/0000-0003-2784-9031 with status 403. Both iDs are
+  valid. orcid.org refuses some automated requests, and win-builder did
+  not flag them.
 
 ## Test environments
 
 * local: Windows 11, R 4.5.2
-* win-builder: R-devel
-* macOS builder: macOS 26.6 (Apple M1), R 4.6.1
+* win-builder: R-devel (2026-12-17 r91109 ucrt)
 
 ## Other comments
 
