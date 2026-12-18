@@ -1,4 +1,4 @@
-# ivcrtest
+# ivcrtest <img src="man/figures/logo.png" align="right" height="138" alt="" />
 
 Testing instrumental variable validity by restricting the sign and magnitude of
 endogeneity. R implementation of the Correlation Restriction (CR) test.
@@ -11,17 +11,26 @@ naive selected-endpoint intervals reported alongside as diagnostics.
 
 ## Install
 
+From [CRAN](https://CRAN.R-project.org/package=ivcrtest):
+
 ```r
-remotes::install_git("https://github.com/Ainura-tur/ivcrtest.git", ref = "v0.2.2")
+install.packages("ivcrtest")
 library(ivcrtest)
 ```
 
-Version 0.2.2 is the current release. It gives the same results as 0.2.1 and
-prepares the package for CRAN; see [NEWS.md](NEWS.md). Version 0.2.1 corrected
-`cr_valid_range()`. With default settings, `iv_cr_test()` gives the same results
-as version 0.2.0, the version used in the paper. To install that version
-exactly, use `ref = "v0.2.0"`. Imports `MASS` and `Matrix`. `wooldridge` is
-needed only for the examples below.
+From GitHub:
+
+```r
+# development version
+remotes::install_git("https://github.com/Ainura-tur/ivcrtest.git")
+# version 0.2.0, the version used in the paper
+remotes::install_git("https://github.com/Ainura-tur/ivcrtest.git", ref = "v0.2.0")
+```
+
+Version 0.2.3 corrects the bound `c_bd` in `CIhybrid()`. The MCUB interval can
+move slightly, but no test decision in the paper's applications changes; see
+[NEWS.md](NEWS.md). Version 0.2.1 corrected `cr_valid_range()`. Imports `MASS`
+and `Matrix`. `wooldridge` is needed only for the examples below.
 
 ## Quick start
 

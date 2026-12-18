@@ -14,6 +14,8 @@
 * `citation("ivcrtest")`, the README and the help pages now give the
   article's volume, issue and pages: Dzhumashev and Tursunalieva (2027),
   *Econometric Reviews* 46(1), 112–137.
+* The README now shows the package logo and explains how to install the
+  package from CRAN.
 
 # ivcrtest 0.2.2
 
